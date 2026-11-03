@@ -1,0 +1,20 @@
+Everything ran cleanly. Here's a summary of what was confirmed:
+
+Step 1 – Target Selection
+
+Dataset has 26,242 user records across 39 clubs
+FC Bayern München is the top favorite club with 5,291 users — confirmed as the target
+Step 2 – Role Mapping (from 01.05.DFL-CLU-00000G_DFL-SEA-0001K8.xml)
+
+Role key is PlayingPositionEnglish in the player XML — no separate GoalKeeper flag, the position string "goalkeeper" serves that purpose
+9 Goalkeepers — Manuel Neuer (DFL-OBJ-0000I4), Sven Ulreich, Daniel Peretz + youth squad
+19 Defenders — Tah, Kim, Davies, Upamecano, Guerreiro, Mazraoui, etc.
+20 Midfielders — Kimmich, Musiala, Palhinha, Goretzka, Olise, etc.
+10 Attackers — Kane, Müller, Gnabry, Coman, Sané, etc.
+Step 3 – Asset Verification
+
+✔ 9 Goal Clips — Kane, Musiala, Davies, Müller goals
+✔ 6 Spiel-Highlights — all Bayern matches (Wolfsburg, Dortmund, Leipzig, Kiel, Frankfurt)
+✔ 5 Other Single Clips — Meisterfeier, Müller last game, beer shower, Kim clearance
+✔ 306 Match XMLs — statistics are embedded inside these, no separate stat files
+✘ SMCS-Beiträge folder is empty (the 4 SMCS videos from hirarchy.txt appear to be listed but not accessible under that prefix)

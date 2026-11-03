@@ -1,0 +1,429 @@
+{
+  "meta": {
+    "club": "FC Bayern München",
+    "club_id": "DFL-CLU-00000G",
+    "club_color": "#dc0a2d",
+    "club_code": "FCB",
+    "season": "2024/2025",
+    "source": "1K8_Bayern.xml  (SeasonStatistic through MatchDay 34)",
+    "stat_notes": {
+      "Passes": "PassesSum — total passes attempted (successful + unsuccessful)",
+      "Goals": "ShotsAtGoalSuccessfull — goals scored by the player",
+      "xG": "xG — expected goals (sum of shot probabilities)",
+      "Saves": "GoalkeeperSaves — shots saved (non-zero only for GK line)"
+    }
+  },
+  "team_totals": {
+    "team": "FC Bayern München",
+    "matches_played": 34,
+    "total_passes": 24466,
+    "total_goals": 96,
+    "total_xG": 88.2194,
+    "total_saves": 53,
+    "goals_conceded": 32,
+    "clean_sheets": 16,
+    "xG_efficiency": 10.7806
+  },
+  "by_line": {
+    "Goalkeeper": {
+      "Passes": 1250,
+      "Goals": 0,
+      "xG": 0.0,
+      "Saves": 53
+    },
+    "Defense": {
+      "Passes": 9591,
+      "Goals": 12,
+      "xG": 9.93,
+      "Saves": 0
+    },
+    "Midfield": {
+      "Passes": 10205,
+      "Goals": 34,
+      "xG": 30.6,
+      "Saves": 0
+    },
+    "Attack": {
+      "Passes": 3420,
+      "Goals": 50,
+      "xG": 47.69,
+      "Saves": 0
+    }
+  },
+  "players": [
+    {
+      "player_id": "DFL-OBJ-0002AU",
+      "name": "Leroy Sané",
+      "line": "Attack",
+      "playing_time": "29:28:41",
+      "passes": 866,
+      "goals": 11,
+      "xG": 9.7324,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0026PM",
+      "name": "Kingsley Coman",
+      "line": "Attack",
+      "playing_time": "23:11:13",
+      "passes": 678,
+      "goals": 5,
+      "xG": 3.8658,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J00ZZ3",
+      "name": "Harry Kane",
+      "line": "Attack",
+      "playing_time": "42:21:03",
+      "passes": 625,
+      "goals": 26,
+      "xG": 22.5403,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0000IA",
+      "name": "Müller",
+      "line": "Attack",
+      "playing_time": "22:22:58",
+      "passes": 567,
+      "goals": 1,
+      "xG": 3.9651,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0027G6",
+      "name": "Serge Gnabry",
+      "line": "Attack",
+      "playing_time": "22:18:11",
+      "passes": 563,
+      "goals": 7,
+      "xG": 6.4821,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01N65",
+      "name": "Mathys Tel",
+      "line": "Attack",
+      "playing_time": "04:46:47",
+      "passes": 120,
+      "goals": 0,
+      "xG": 0.9484,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J022UQ",
+      "name": "Jonah Kusi-Asare",
+      "line": "Attack",
+      "playing_time": "00:06:31",
+      "passes": 1,
+      "goals": 0,
+      "xG": 0.1534,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01UDE",
+      "name": "Wisdom Mike",
+      "line": "Attack",
+      "playing_time": "00:00:00",
+      "passes": 0,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01AE6",
+      "name": "Kim",
+      "line": "Defense",
+      "playing_time": "40:50:41",
+      "passes": 2494,
+      "goals": 2,
+      "xG": 2.0202,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0027KL",
+      "name": "Dayot Upamecano",
+      "line": "Defense",
+      "playing_time": "31:18:05",
+      "passes": 1878,
+      "goals": 2,
+      "xG": 1.7946,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J014SI",
+      "name": "Eric Dier",
+      "line": "Defense",
+      "playing_time": "26:25:54",
+      "passes": 1426,
+      "goals": 2,
+      "xG": 0.97,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0027AH",
+      "name": "Raphaël Guerreiro",
+      "line": "Defense",
+      "playing_time": "27:29:32",
+      "passes": 1238,
+      "goals": 4,
+      "xG": 2.6905,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-002FWZ",
+      "name": "Alphonso Davies",
+      "line": "Defense",
+      "playing_time": "27:51:09",
+      "passes": 1161,
+      "goals": 1,
+      "xG": 1.4603,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-002GIC",
+      "name": "Stanišić",
+      "line": "Defense",
+      "playing_time": "15:56:57",
+      "passes": 735,
+      "goals": 0,
+      "xG": 0.4539,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01DZW",
+      "name": "Boey",
+      "line": "Defense",
+      "playing_time": "10:31:06",
+      "passes": 446,
+      "goals": 0,
+      "xG": 0.1342,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01ILL",
+      "name": "Ito",
+      "line": "Defense",
+      "playing_time": "04:34:27",
+      "passes": 196,
+      "goals": 1,
+      "xG": 0.4105,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01SJB",
+      "name": "Adam Aznou",
+      "line": "Defense",
+      "playing_time": "00:22:01",
+      "passes": 17,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0000I4",
+      "name": "Manuel Neuer",
+      "line": "Goalkeeper",
+      "playing_time": "35:38:50",
+      "passes": 857,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 35,
+      "goalkeeper": true
+    },
+    {
+      "player_id": "DFL-OBJ-J01JM5",
+      "name": "Jonas Urbig",
+      "line": "Goalkeeper",
+      "playing_time": "12:55:24",
+      "passes": 266,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 16,
+      "goalkeeper": true
+    },
+    {
+      "player_id": "DFL-OBJ-J019VH",
+      "name": "Peretz",
+      "line": "Goalkeeper",
+      "playing_time": "04:44:23",
+      "passes": 101,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 2,
+      "goalkeeper": true
+    },
+    {
+      "player_id": "DFL-OBJ-0000LT",
+      "name": "Ulreich",
+      "line": "Goalkeeper",
+      "playing_time": "01:33:44",
+      "passes": 26,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": true
+    },
+    {
+      "player_id": "DFL-OBJ-J01XKK",
+      "name": "Pavlešić",
+      "line": "Goalkeeper",
+      "playing_time": "00:00:00",
+      "passes": 0,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": true
+    },
+    {
+      "player_id": "DFL-OBJ-J01Q0E",
+      "name": "Max Schmitt",
+      "line": "Goalkeeper",
+      "playing_time": "00:00:00",
+      "passes": 0,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": true
+    },
+    {
+      "player_id": "DFL-OBJ-0002F5",
+      "name": "Joshua Kimmich",
+      "line": "Midfield",
+      "playing_time": "50:55:20",
+      "passes": 3489,
+      "goals": 3,
+      "xG": 2.2283,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01KAH",
+      "name": "Pavlović",
+      "line": "Midfield",
+      "playing_time": "25:35:03",
+      "passes": 1515,
+      "goals": 1,
+      "xG": 0.5628,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01R3R",
+      "name": "Michael Olise",
+      "line": "Midfield",
+      "playing_time": "41:18:18",
+      "passes": 1405,
+      "goals": 12,
+      "xG": 10.6796,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-000191",
+      "name": "Leon Goretzka",
+      "line": "Midfield",
+      "playing_time": "24:15:33",
+      "passes": 1203,
+      "goals": 4,
+      "xG": 2.8698,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-0027T1",
+      "name": "Laimer",
+      "line": "Midfield",
+      "playing_time": "30:47:25",
+      "passes": 1105,
+      "goals": 2,
+      "xG": 2.1119,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-002GCR",
+      "name": "Musiala",
+      "line": "Midfield",
+      "playing_time": "31:57:05",
+      "passes": 934,
+      "goals": 12,
+      "xG": 11.3064,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01590",
+      "name": "João Palhinha",
+      "line": "Midfield",
+      "playing_time": "12:28:41",
+      "passes": 541,
+      "goals": 0,
+      "xG": 0.7531,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01CNV",
+      "name": "Vidović",
+      "line": "Midfield",
+      "playing_time": "00:26:58",
+      "passes": 10,
+      "goals": 0,
+      "xG": 0.0858,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01EAZ",
+      "name": "Ibrahimović",
+      "line": "Midfield",
+      "playing_time": "00:01:25",
+      "passes": 3,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01KE4",
+      "name": "Aseko Nkili",
+      "line": "Midfield",
+      "playing_time": "00:00:00",
+      "passes": 0,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": false
+    },
+    {
+      "player_id": "DFL-OBJ-J01UD5",
+      "name": "Karl",
+      "line": "Midfield",
+      "playing_time": "00:00:00",
+      "passes": 0,
+      "goals": 0,
+      "xG": 0.0,
+      "saves": 0,
+      "goalkeeper": false
+    }
+  ]
+}

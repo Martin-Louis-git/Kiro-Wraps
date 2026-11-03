@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<PutDataRequest RequestId="d0f28638-9d9e-4af3-a2b5-7aed57654f7b" MessageTime="2025-12-15T11:22:18.767+00:00" TransmissionComplete="true" TransmissionSuspended="false">
+  <MatchInformation>
+        <General TypeOfSport="Fußball" CompetitionName="Bundesliga" CompetitionId="DFL-COM-000001" Host="Die Liga - Fußballverband e.V. (Ligaverband)" Type="Ligabetrieb" MatchDay="1" MatchType="matchDayFirstHalf" Season="2024/2025" SeasonId="DFL-SEA-0001K8" PlannedKickoffTime="2024-08-25T13:30:00.000+00:00" KickoffTime="2024-08-25T13:30:43.200+00:00" MatchId="DFL-MAT-J0403A" DlProviderId="186742" MatchTitle="VfL Wolfsburg:FC Bayern München" HomeTeamName="VfL Wolfsburg" HomeTeamId="DFL-CLU-000003" HomeTeamShortName="Wolfsburg" HomeTeamThreeLetterCode="WOB" GuestTeamName="FC Bayern München" GuestTeamId="DFL-CLU-00000G" GuestTeamShortName="Bayern" GuestTeamThreeLetterCode="FCB" Result="2:3" MatchMode="Reguläre Spielzeit (2x45min)" Section="BUNDESLIGA / HERBSTMEISTERSCHAFT" SectionType="HINRUNDE" Round="Bundesliga / 01.Runde" CompetitionLabel="BUNDESLIGA" />
+    <Environment Country="Deutschland" StadiumId="DFL-STA-000003" StadiumName="Volkswagen Arena" StadiumAddress="In den Allerwiesen 1, 38446 Wolfsburg" NeutralVenue="false" Roof="open" Floodlight="on" Temperature="21" AirHumidity="50" AirPressure="1020" PitchErosion="none" NumberOfSpectators="30000" StadiumCapacity="28917" Precipitation="none" SoldOut="true" PitchX="105.00" PitchY="68.00" />
+    <Teams>
+          <Team TeamId="DFL-CLU-00000G" TeamName="FC Bayern München" ShortName="Bayern" ThreeLetterCode="FCB" Role="guest" PlayerShirtType="Auswärtstrikot" PlayerShirtMainColor="#000000" PlayerShirtSecondaryColor="#77C5D5" PlayerShirtNumberColor="#A55343" LineUp="4-2-3-1">
+            <Players>
+                  <Player PersonId="DFL-OBJ-0000I4" ShirtNumber="1" FirstName="Manuel Peter" LastName="Neuer" Shortname="Manuel Neuer" Starting="true" PlayingPosition="TW" TeamLeader="true" />
+                  <Player PersonId="DFL-OBJ-0027KL" ShirtNumber="2" FirstName="Dayotchanculle Oswald" LastName="Upamecano" Shortname="Dayot Upamecano" Starting="true" PlayingPosition="IVL" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01AE6" ShirtNumber="3" FirstName="Minjae" LastName="Kim" Shortname="M. Kim" Starting="true" PlayingPosition="IVR" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0002F5" ShirtNumber="6" FirstName="Joshua Walter" LastName="Kimmich" Shortname="Joshua Kimmich" Starting="true" PlayingPosition="DMR" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0027G6" ShirtNumber="7" FirstName="Serge David" LastName="Gnabry" Shortname="Serge Gnabry" Starting="true" PlayingPosition="OLM" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J00ZZ3" ShirtNumber="9" FirstName="Harry Edward" LastName="Kane" Shortname="Harry Kane" Starting="true" PlayingPosition="STZ" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01R3R" ShirtNumber="17" FirstName="Michael Akpovie" LastName="Olise" Shortname="Michael Olise" Starting="true" PlayingPosition="ORM" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-002FWZ" ShirtNumber="19" FirstName="Alphonso Boyle" LastName="Davies" Shortname="Alphonso Davies" Starting="true" PlayingPosition="LV" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01DZW" ShirtNumber="23" FirstName="Sacha" LastName="Boey" Shortname="S. Boey" Starting="true" PlayingPosition="RV" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-002GCR" ShirtNumber="42" FirstName="Jamal" LastName="Musiala" Shortname="J. Musiala" Starting="true" PlayingPosition="ZO" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01KAH" ShirtNumber="45" FirstName="Aleksandar" LastName="Pavlović" Shortname="A. Pavlović" Starting="true" PlayingPosition="DML" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-000191" ShirtNumber="8" FirstName="Leon Christoph" LastName="Goretzka" Shortname="Leon Goretzka" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0026PM" ShirtNumber="11" FirstName="Kingsley Junior" LastName="Coman" Shortname="Kingsley Coman" Starting="false" PlayingPosition="OLM" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J014SI" ShirtNumber="15" FirstName="Eric Jeremy Edgar" LastName="Dier" Shortname="Eric Dier" Starting="false" PlayingPosition="IVZ" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01590" ShirtNumber="16" FirstName="João Maria" LastName="Lobo Alves Palhares Costa Palhinha Gonçalves" Shortname="João Palhinha" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0027AH" ShirtNumber="22" FirstName="Raphaël Adelino José" LastName="Guerreiro" Shortname="Raphaël Guerreiro" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0000IA" ShirtNumber="25" FirstName="Thomas" LastName="Müller" Shortname="T. Müller" Starting="false" PlayingPosition="OHR" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0000LT" ShirtNumber="26" FirstName="Sven" LastName="Ulreich" Shortname="S. Ulreich" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0027T1" ShirtNumber="27" FirstName="Konrad" LastName="Laimer" Shortname="K. Laimer" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01N65" ShirtNumber="39" FirstName="Mathys Henri" LastName="Tel" Shortname="Mathys Tel" Starting="false" TeamLeader="false" />
+            </Players>
+            <TrainerStaff>
+                  <Trainer PersonId="DFL-OBJ-00258D" Role="assistantHeadcoach" FirstName="Michael" LastName="Rechner" Shortname="M. Rechner" />
+                  <Trainer PersonId="DFL-OBJ-002A4J" Role="headcoach" FirstName="Vincent Jean Mpoy" LastName="Kompany" Shortname="Vincent Kompany" />
+                  <Trainer PersonId="DFL-OBJ-002G12" Role="assistantHeadcoach" FirstName="René" LastName="Marić" Shortname="R. Marić" />
+                  <Trainer PersonId="DFL-OBJ-J021J3" Role="assistantHeadcoach" FirstName="Aaron" LastName="Danks" Shortname="A. Danks" />
+                  <Trainer PersonId="DFL-OBJ-J021J4" Role="assistantHeadcoach" FirstName="Floribert" LastName="N&#x27;Galula" Shortname="F. N&#x27;Galula" />
+            </TrainerStaff>
+            <OfficialStaff>
+            </OfficialStaff>
+          </Team>
+          <Team TeamId="DFL-CLU-000003" TeamName="VfL Wolfsburg" ShortName="Wolfsburg" ThreeLetterCode="WOB" Role="home" PlayerShirtType="Heimtrikot" PlayerShirtMainColor="#2BEB00" PlayerShirtSecondaryColor="#009649" PlayerShirtNumberColor="#009649" LineUp="4-2-3-1">
+            <Players>
+                  <Player PersonId="DFL-OBJ-J01B4G" ShirtNumber="1" FirstName="Kamil Mieczysław" LastName="Grabara" Shortname="Kamil Grabara" Starting="true" PlayingPosition="TW" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01FBP" ShirtNumber="2" FirstName="Kilian" LastName="Fischer" Shortname="K. Fischer" Starting="true" PlayingPosition="RV" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-002G53" ShirtNumber="3" FirstName="Sebastiaan" LastName="Bornauw" Shortname="S. Bornauw" Starting="true" PlayingPosition="IVR" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J017LG" ShirtNumber="5" FirstName="Cédric Adrian" LastName="Zesiger" Shortname="Cédric Zesiger" Starting="true" PlayingPosition="IVL" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01EAG" ShirtNumber="11" FirstName="Tiago" LastName="Barreiros de Melo Tomás" Shortname="Tiago Tomás" Starting="true" PlayingPosition="OLM" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01FYE" ShirtNumber="16" FirstName="Jakub Piotr" LastName="Kamiński" Shortname="Jakub Kamiński" Starting="true" PlayingPosition="LV" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01BE1" ShirtNumber="19" FirstName="Lovro" LastName="Majer" Shortname="L. Majer" Starting="true" PlayingPosition="ZO" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0028CM" ShirtNumber="20" FirstName="Bote Ridle" LastName="Nzuzi Baku" Shortname="Ridle Baku" Starting="true" PlayingPosition="ORM" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0000Y4" ShirtNumber="27" FirstName="Maximilian" LastName="Arnold" Shortname="M. Arnold" Starting="true" PlayingPosition="DMR" TeamLeader="true" />
+                  <Player PersonId="DFL-OBJ-J0165W" ShirtNumber="32" FirstName="Mattias Olof" LastName="Svanberg" Shortname="Mattias Svanberg" Starting="true" PlayingPosition="DML" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01K33" ShirtNumber="39" FirstName="Patrick" LastName="Wimmer" Shortname="P. Wimmer" Starting="true" PlayingPosition="STZ" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01SXS" ShirtNumber="8" FirstName="Nicolas Louis Marcel" LastName="Cozza" Shortname="Nicolas Cozza" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0028NG" ShirtNumber="17" FirstName="Kevin" LastName="Behrens" Shortname="K. Behrens" Starting="false" PlayingPosition="STZ" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J019ZE" ShirtNumber="23" FirstName="Jonas Older" LastName="Wind" Shortname="Jonas Wind" Starting="false" PlayingPosition="STR" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01K9O" ShirtNumber="24" FirstName="Bence" LastName="Dardai" Shortname="B. Dardai" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-00013R" ShirtNumber="29" FirstName="Marius" LastName="Müller" Shortname="M. Müller" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-0001V4" ShirtNumber="31" FirstName="Yannick" LastName="Gerhardt" Shortname="Y. Gerhardt" Starting="false" PlayingPosition="HR" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01KAF" ShirtNumber="33" FirstName="David Uyoyo" LastName="Odogu" Shortname="David Odogu" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01L9E" ShirtNumber="37" FirstName="Jonathan Kenechi" LastName="Akaegbobi" Shortname="Jonathan Akaegbobi" Starting="false" TeamLeader="false" />
+                  <Player PersonId="DFL-OBJ-J01XPG" ShirtNumber="38" FirstName="Bennit" LastName="Bröger" Shortname="B. Bröger" Starting="false" TeamLeader="false" />
+            </Players>
+            <TrainerStaff>
+                  <Trainer PersonId="DFL-OBJ-0001BU" Role="headcoach" FirstName="Ralph" LastName="Hasenhüttl" Shortname="R. Hasenhüttl" />
+                  <Trainer PersonId="DFL-OBJ-00285X" Role="assistantHeadcoach" FirstName="Pascal" LastName="Formann" Shortname="P. Formann" />
+                  <Trainer PersonId="DFL-OBJ-0028S4" Role="assistantHeadcoach" FirstName="Patrick" LastName="Hasenhüttl" Shortname="P. Hasenhüttl" />
+                  <Trainer PersonId="DFL-OBJ-J020K2" Role="assistantHeadcoach" FirstName="Craig" LastName="Fleming" Shortname="C. Fleming" />
+            </TrainerStaff>
+            <OfficialStaff>
+            </OfficialStaff>
+          </Team>
+    </Teams>
+    <Referees>
+          <Referee PersonId="DFL-OBJ-00012A" Role="refereeObserver" FirstName="Michael" LastName="Weiner" Shortname="M. Weiner" />
+          <Referee PersonId="DFL-OBJ-00011Q" Role="referee" FirstName="Daniel Stanislaw" LastName="Siebert" Shortname="Daniel Siebert" />
+          <Referee PersonId="DFL-OBJ-00014R" Role="firstAssistant" FirstName="Jan" LastName="Seidel" Shortname="J. Seidel" />
+          <Referee PersonId="DFL-OBJ-000146" Role="secondAssistant" FirstName="Rafael Robert" LastName="Foltyn" Shortname="Rafael Foltyn" />
+          <Referee PersonId="DFL-OBJ-0026LI" Role="videoRefereeAssistant" FirstName="Dr. Justus" LastName="Zorn" Shortname="D. Zorn" />
+          <Referee PersonId="DFL-OBJ-0027E1" Role="videoReferee" FirstName="Pascal" LastName="Müller" Shortname="P. Müller" />
+          <Referee PersonId="DFL-OBJ-002G3S" Role="fourthOfficial" FirstName="Dr. Florian" LastName="Exner" Shortname="D. Exner" />
+    </Referees>
+    <OtherGameInformation TotalTimeFirstHalf="2888320" TotalTimeSecondHalf="3010160" PlayingTimeFirstHalf="1625440" PlayingTimeSecondHalf="1514960" />
+  </MatchInformation>
+</PutDataRequest>

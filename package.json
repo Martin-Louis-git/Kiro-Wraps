@@ -1,0 +1,6 @@
+{
+  "name": "kiro-wraps",
+  "version": "1.0.0",
+  "description": "Bundesliga Wrapped – root workspace (Python backend + Expo app)",
+  "private": true
+}
